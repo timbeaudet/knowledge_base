@@ -1,11 +1,10 @@
 
-## Discusion Topic: What shinies are you chasing?
+## Discussion Topic: Did You See Steam Canceled Next Fest?
 
-# Objectives for Today 2026-11-23
+# Objectives for Today 2026-12-02
 
-- Update the KPI of the adventure.
-- Declare a short week for holidays.
-- Making a card game, the best we can.
+- Discussing Steam Next Fest and potential Future Plans / Targets.
+- Building a Rogue-like Rally Racing Game
 - Just having fun.
 
 ## Events / Notices / Coming Soon
