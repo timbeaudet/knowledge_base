@@ -1,11 +1,10 @@
 
 ## Discussion Topic: Did You See Steam Canceled Next Fest?
 
-# Objectives for Today 2026-12-07
+# Objectives for Today 2026-12-11
 
-- Update the Key Performance Indicators
-- Add/Integrate a Trigger when a Tile is finished.
-- Figure out when Risk will roll; and make that happen.
+- Working on Make Better Games jam.
+- Trying to integrate Jolt Physics into a small project.
 - Just having fun.
 
 ## Events / Notices / Coming Soon
