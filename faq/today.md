@@ -1,10 +1,11 @@
 
-## Discussion Topic: Did You See Steam Canceled Next Fest?
+## Discussion Topic: How did your Make Better Games jam go?
 
-# Objectives for Today 2026-12-11
+# Objectives for Today 2026-12-14
 
-- Working on Make Better Games jam.
-- Trying to integrate Jolt Physics into a small project.
+- Update the KPIs
+- Finishing and submitting my game for Make Better Games jam.
+- Playing the submissions of Make Better Games jam.
 - Just having fun.
 
 ## Events / Notices / Coming Soon
