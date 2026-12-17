@@ -1,7 +1,7 @@
 
 ## Discussion Topic: How did your Make Better Games jam go?
 
-# Objectives for Today 2026-12-16
+# Objectives for Today 2026-12-17
 
 - Figure out what 2027 might hold for Tyre Bytes; what directions to chase?
 - Attempt to get the nightly builds working before the new year comes.
