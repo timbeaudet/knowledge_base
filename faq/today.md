@@ -1,12 +1,11 @@
 
 ## Discussion Topic: How did your Make Better Games jam go?
 
-# Objectives for Today 2026-12-17
+# Objectives for Today 2026-12-18
 
 - Figure out what 2027 might hold for Tyre Bytes; what directions to chase?
-- Attempt to get the nightly builds working before the new year comes.
-- Replacing tb_error with tb_error_log to keep moving towards that API break.
-- Potentially playing with OBS '5 sources' idea...
+- Figure out how to bring more FUN, JOY and EXPERIMENTAL stuffs to the adventure.
+- Continue with the TurtleBrains API cleanup...
 - Just having fun.
 
 ## Events / Notices / Coming Soon
