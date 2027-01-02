@@ -6,7 +6,7 @@
 HAPPY NEW YEAR TURTLES!
 
 - Talking about 2027 to see what directions Tyre Bytes may chase...
-- More API cleanup and chill game development.
+- Trying to add Polls and extra features to Overlay / TurtleBot.
 - Just having fun. 
 
 ## Events / Notices / Coming Soon
